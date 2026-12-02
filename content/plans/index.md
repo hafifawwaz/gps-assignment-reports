@@ -8,7 +8,8 @@ Work items by status: inbox (to start or discuss with sensei), on-going, on hold
 
 ### Inbox
 
-<p class="empty">Nothing here.</p>
+- [Zenrin points and Kihon buildings](d-building-points-polygons.md)
+- [Non-overlapping entity layers](d-entity-layers.md)
 
 </div>
 
@@ -18,6 +19,7 @@ Work items by status: inbox (to start or discuss with sensei), on-going, on hold
 
 - [Nested probabilities](d-nested-probabilities.md)
 - [Seasonal variance](d-seasonal-variance.md)
+- [Full-year MILES clip](d-seasonal-year-clip.md)
 
 </div>
 

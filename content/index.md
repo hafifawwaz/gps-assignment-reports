@@ -8,9 +8,9 @@ hide:
 
 # Recently updated
 
-- <span class="chip chip-progress">Progress</span> [Individual meeting progress](progress/d-progress-25-11-2026.md) <span class="recent-date">edited 25-11-2026</span>
-- <span class="chip chip-plan">Plan</span> [Seasonal variance](plans/d-seasonal-variance.md) <span class="recent-date">edited 16-11-2026</span>
-- <span class="chip chip-progress">Progress</span> [Publications and doctoral plan](progress/d-progress-20-10-2026.md) <span class="recent-date">edited 06-11-2026</span>
+- <span class="chip chip-plan">Plan</span> [Zenrin points and Kihon buildings](plans/d-building-points-polygons.md) <span class="recent-date">edited 01-12-2026</span>
+- <span class="chip chip-plan">Plan</span> [Non-overlapping entity layers](plans/d-entity-layers.md) <span class="recent-date">edited 01-12-2026</span>
+- <span class="chip chip-plan">Plan</span> [Full-year MILES clip](plans/d-seasonal-year-clip.md) <span class="recent-date">edited 01-12-2026</span>
 
 </div>
 
@@ -20,7 +20,8 @@ hide:
 
 ## [Inbox](plans/index.md) { .home-section }
 
-<p class="empty">Nothing yet.</p>
+- [Zenrin points and Kihon buildings](plans/d-building-points-polygons.md)
+- [Non-overlapping entity layers](plans/d-entity-layers.md)
 
 </div>
 
@@ -30,6 +31,7 @@ hide:
 
 - [Nested probabilities](plans/d-nested-probabilities.md)
 - [Seasonal variance](plans/d-seasonal-variance.md)
+- [Full-year MILES clip](plans/d-seasonal-year-clip.md)
 
 </div>
 

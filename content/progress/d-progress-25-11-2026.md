@@ -3,7 +3,7 @@ source: report/progress/d-progress-25-11-2026.md
 date: 25-11-2026
 kind: progress
 comments: true
-generated: 2026-11-25T17:14:44
+generated: 2026-12-02T09:11:56
 ---
 
 # Individual meeting progress
@@ -163,3 +163,9 @@ generated: 2026-11-25T17:14:44
 - **Without home and work and without the stadium:** only summer stays lower, by about 2 points.
 - The other two settings show the same pattern: In between almost the same numbers, Kato 1 min smaller differences.
 - "Stadium area" means stays within 250 m of the baseball stadium next to Hiroshima Station.
+
+Feedback
+
+- Modeling out of home activity (mainly outdoor)
+- Oyama sensei’s paper (https://www.sciencedirect.com/science/article/pii/S0965856424000466)
+- En-route decision

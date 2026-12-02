@@ -3,7 +3,7 @@ source: report/threads/d-doctoral-plan.md
 date: 26-10-2026
 kind: thread
 comments: true
-generated: 2026-10-27T18:04:09
+generated: 2026-12-02T09:11:56
 ---
 
 # Doctoral plan
@@ -39,6 +39,6 @@ Meetings: [Publications and doctoral plan](../progress/d-progress-20-10-2026.md)
 
 <div class="backlinks" markdown>
 
-**Linked from** [Comprehensive literature review](../plans/d-comprehensive-litrev.md) · [Nested probabilities](../plans/d-nested-probabilities.md) · [Open space in the ground truth](../plans/d-gt-open-space.md) · [Publications and doctoral plan](../progress/d-progress-20-10-2026.md) · [Seasonal variance](../plans/d-seasonal-variance.md) · [Sequence-aware assignment](../plans/d-sequence-aware.md) · [Street segmentation](../plans/d-street-segmentation.md) · [Transferability](../plans/d-transferability.md)
+**Linked from** [Comprehensive literature review](../plans/d-comprehensive-litrev.md) · [Full-year MILES clip](../plans/d-seasonal-year-clip.md) · [Nested probabilities](../plans/d-nested-probabilities.md) · [Non-overlapping entity layers](../plans/d-entity-layers.md) · [Open space in the ground truth](../plans/d-gt-open-space.md) · [Publications and doctoral plan](../progress/d-progress-20-10-2026.md) · [Seasonal variance](../plans/d-seasonal-variance.md) · [Sequence-aware assignment](../plans/d-sequence-aware.md) · [Street segmentation](../plans/d-street-segmentation.md) · [Transferability](../plans/d-transferability.md) · [Zenrin points and Kihon buildings](../plans/d-building-points-polygons.md)
 
 </div>

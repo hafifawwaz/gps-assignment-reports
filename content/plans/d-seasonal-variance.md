@@ -3,7 +3,7 @@ source: report/plans/d-seasonal-variance.md
 date: 26-10-2026
 kind: plan
 comments: true
-generated: 2026-11-25T17:14:44
+generated: 2026-12-02T09:11:56
 ---
 
 # Seasonal variance
@@ -335,6 +335,6 @@ Part of [Doctoral plan](../threads/d-doctoral-plan.md).
 
 <div class="backlinks" markdown>
 
-**Linked from** [Doctoral plan](../threads/d-doctoral-plan.md) · [Publications and doctoral plan](../progress/d-progress-20-10-2026.md)
+**Linked from** [Doctoral plan](../threads/d-doctoral-plan.md) · [Full-year MILES clip](d-seasonal-year-clip.md) · [Publications and doctoral plan](../progress/d-progress-20-10-2026.md)
 
 </div>

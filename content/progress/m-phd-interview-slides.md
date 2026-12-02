@@ -3,7 +3,7 @@ source: report/progress/m-phd-interview-slides.md
 date: 07-08-2026
 kind: progress
 comments: true
-generated: 2026-11-25T17:15:42
+generated: 2026-12-02T09:15:58
 ---
 
 # PhD interview slides

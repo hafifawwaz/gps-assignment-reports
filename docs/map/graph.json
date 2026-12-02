@@ -134,11 +134,25 @@
    "url": "../plans/csisdays-2026/"
   },
   {
+   "id": "plans/d-building-points-polygons.md",
+   "title": "Zenrin points and Kihon buildings",
+   "kind": "plan",
+   "date": "01-12-2026",
+   "url": "../plans/d-building-points-polygons/"
+  },
+  {
    "id": "plans/d-comprehensive-litrev.md",
    "title": "Comprehensive literature review",
    "kind": "plan",
    "date": "16-10-2026",
    "url": "../plans/d-comprehensive-litrev/"
+  },
+  {
+   "id": "plans/d-entity-layers.md",
+   "title": "Non-overlapping entity layers",
+   "kind": "plan",
+   "date": "01-12-2026",
+   "url": "../plans/d-entity-layers/"
   },
   {
    "id": "plans/d-gt-open-space.md",
@@ -160,6 +174,13 @@
    "kind": "plan",
    "date": "26-10-2026",
    "url": "../plans/d-seasonal-variance/"
+  },
+  {
+   "id": "plans/d-seasonal-year-clip.md",
+   "title": "Full-year MILES clip",
+   "kind": "plan",
+   "date": "26-11-2026",
+   "url": "../plans/d-seasonal-year-clip/"
   },
   {
    "id": "plans/d-sequence-aware.md",
@@ -1776,11 +1797,23 @@
    "target": "threads/m-thesis-summary.md"
   },
   {
+   "source": "plans/d-building-points-polygons.md",
+   "target": "threads/d-doctoral-plan.md"
+  },
+  {
    "source": "plans/d-comprehensive-litrev.md",
    "target": "plans/d-sequence-aware.md"
   },
   {
    "source": "plans/d-comprehensive-litrev.md",
+   "target": "threads/d-doctoral-plan.md"
+  },
+  {
+   "source": "plans/d-entity-layers.md",
+   "target": "plans/d-building-points-polygons.md"
+  },
+  {
+   "source": "plans/d-entity-layers.md",
    "target": "threads/d-doctoral-plan.md"
   },
   {
@@ -1825,6 +1858,14 @@
   },
   {
    "source": "plans/d-seasonal-variance.md",
+   "target": "threads/d-doctoral-plan.md"
+  },
+  {
+   "source": "plans/d-seasonal-year-clip.md",
+   "target": "plans/d-seasonal-variance.md"
+  },
+  {
+   "source": "plans/d-seasonal-year-clip.md",
    "target": "threads/d-doctoral-plan.md"
   },
   {
@@ -1877,7 +1918,15 @@
   },
   {
    "source": "plans/index.md",
+   "target": "plans/d-building-points-polygons.md"
+  },
+  {
+   "source": "plans/index.md",
    "target": "plans/d-comprehensive-litrev.md"
+  },
+  {
+   "source": "plans/index.md",
+   "target": "plans/d-entity-layers.md"
   },
   {
    "source": "plans/index.md",
@@ -1890,6 +1939,10 @@
   {
    "source": "plans/index.md",
    "target": "plans/d-seasonal-variance.md"
+  },
+  {
+   "source": "plans/index.md",
+   "target": "plans/d-seasonal-year-clip.md"
   },
   {
    "source": "plans/index.md",

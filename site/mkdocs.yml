@@ -37,6 +37,11 @@ nav:
 - Plans:
   - plans/index.md
   - '2026':
+    - December:
+      - non-overlapping entity layers: plans/d-entity-layers.md
+      - zenrin points and kihon buildings: plans/d-building-points-polygons.md
+    - November:
+      - full-year miles clip: plans/d-seasonal-year-clip.md
     - October:
       - csis days 2026: plans/csisdays-2026.md
       - ceus paper: plans/m-ceus-paper.md
